@@ -1,2 +1,10 @@
-# personal-finance-tracker.
-The Personal Finance Tracker is a responsive web application developed to help users manage their daily income and expenses efficiently. Users can add, categorize, search and delete transactions, set budget limits, and monitor their available balance. The application displays spending patterns through visual charts and allows users.
+# Personal Finance Tracker
+A responsive beginner-friendly finance dashboard.
+## Run
+Open index.html in a modern browser, or run `python -m http.server 8000` and visit http://localhost:8000.
+## Features
+Add/delete transactions, category spending chart, budget warning, search, CSV export, local browser storage.
+## Limitations
+Single-browser demo only. No login, backend, database, JWT, cloud sync or automated tests. Do not enter sensitive financial information. Budget is applied to all recorded expenses, not filtered by month.
+## Publish
+Upload these files to a new GitHub repository and enable GitHub Pages from Settings > Pages > Deploy from branch > main / root.
